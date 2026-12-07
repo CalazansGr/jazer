@@ -39,3 +39,135 @@ a:focus-visible, button:focus-visible { outline-color: var(--jz-asparagus); }
 
 /* ---------- Aviso de cookies ---------- */
 #gpc-lgpd_botoes-confirmar { background-color: var(--jz-fern) !important; color: #fff !important; }
+
+/* =====================================================================
+   Visual atualizado (v2): cantos arredondados, sombras suaves,
+   degradês verdes, botões em pílula e cartões com efeito ao passar o mouse.
+   ===================================================================== */
+:root {
+  --jz-paper: #f5f8ea;           /* fundo claro esverdeado */
+  --jz-line: rgba(20, 44, 20, .08);
+  --jz-shadow: 0 1px 2px rgba(20, 44, 20, .05), 0 12px 32px -12px rgba(20, 44, 20, .22);
+  --jz-shadow-hover: 0 2px 4px rgba(20, 44, 20, .06), 0 24px 44px -14px rgba(20, 44, 20, .32);
+  --jz-radius: 22px;
+}
+html { scroll-behavior: smooth; }
+::selection { background: var(--jz-mindaro); color: var(--jz-dark); }
+
+/* ---------- Topo ---------- */
+.novo-cabecalho {
+  background: rgba(255, 255, 255, .9) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border-bottom: 1px solid var(--jz-line) !important;
+}
+.novo-wordmark { font-size: 26px !important; font-weight: 800 !important; letter-spacing: -.04em !important; }
+.novo-nav a { padding: 8px 14px; border-radius: 999px; transition: background .2s, color .2s !important; }
+.novo-nav a:hover { background: var(--jz-paper); color: var(--jz-green) !important; }
+.novo-cta {
+  border-radius: 999px !important;
+  background: var(--jz-dark) !important;
+  color: #fff !important;
+  padding: 11px 22px !important;
+  box-shadow: 0 8px 18px -8px rgba(20, 44, 20, .6);
+  transition: transform .2s, background .2s, box-shadow .2s !important;
+}
+.novo-cta:hover { background: var(--jz-green) !important; transform: translateY(-1px); }
+@media (max-width: 800px) {
+  .novo-wordmark { font-size: 22px !important; }
+  .novo-cta { padding: 9px 16px !important; }
+}
+
+/* ---------- Abertura (serviços) ---------- */
+#b_155069_1_167146745024704601 {
+  background: radial-gradient(900px 380px at 85% -10%, rgba(228, 235, 156, .55), transparent 70%),
+              radial-gradient(700px 320px at 0% 0%, rgba(141, 167, 80, .18), transparent 70%),
+              linear-gradient(#fff, #fff) !important;
+}
+#e_155069_1_167146759948531662 .c * { letter-spacing: -.03em; font-weight: 800 !important; color: var(--jz-dark) !important; }
+#e_155069_1_167146764083199987 .c * { color: #4a5d45 !important; }
+#e_155069_1_167146759948531662 { overflow: visible; }
+#e_155069_1_167146759948531662::before {
+  content: "CADEIRAS DE ESCRITÓRIO";
+  position: absolute; left: 50%; top: -34px; transform: translateX(-50%);
+  white-space: nowrap; font: 700 12px/1 "Poppins", sans-serif; letter-spacing: .16em;
+  color: var(--jz-green); background: var(--jz-mindaro); padding: 8px 16px; border-radius: 999px;
+}
+
+@media (max-width: 800px) {
+  #e_155069_1_167146759948531662::before {
+    position: static; transform: none; display: block; width: max-content;
+    margin: 0 auto 14px; font-size: 11px;
+  }
+}
+
+/* Cartões dos serviços */
+#b_155069_1_167146745024704601 .c.e_caixa {
+  background: #fff !important;
+  border: 1px solid var(--jz-line) !important;
+  border-radius: var(--jz-radius) !important;
+  box-shadow: var(--jz-shadow);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+#b_155069_1_167146745024704601 .c.e_caixa:hover { transform: translateY(-6px); box-shadow: var(--jz-shadow-hover); }
+
+/* ---------- Faixas e imagens ---------- */
+#b_155069_1_167146875309672076,
+#b_155069_1_167146976390925986 { background-color: var(--jz-paper) !important; }
+#b_155069_1_167146821750603574 .e_imagem .c.imagem,
+#b_155069_1_167146875309672076 .e_imagem .c.imagem,
+#b_155069_1_167146875309672076 .e_imagem .c.imagem .imagem_fundo { border-radius: var(--jz-radius) !important; }
+#b_155069_1_167146875309672076 .e_imagem .c.imagem { box-shadow: var(--jz-shadow); overflow: hidden; }
+#b_155069_1_167146821750603574 .e_titulo .c *,
+#b_155069_1_167146875309672076 .e_titulo .c *,
+#b_155069_1_167146976390925986 .e_titulo .c * { letter-spacing: -.03em; }
+
+/* ---------- Vantagens ---------- */
+#b_155069_1_167146837523388084 {
+  background: radial-gradient(800px 420px at 100% 0%, rgba(141, 167, 80, .35), transparent 65%),
+              linear-gradient(135deg, #142c14 0%, #2d5128 62%, #3b6a2c 100%) !important;
+}
+#b_155069_1_167146837523388084 .e_imagem .c.imagem { border-radius: 28px !important; overflow: hidden; }
+#b_155069_1_167146837523388084 .gpc-e.e_icone .c {
+  background: rgba(228, 235, 156, .14); border-radius: 14px; box-shadow: inset 0 0 0 1px rgba(228, 235, 156, .25);
+}
+
+/* ---------- Números ---------- */
+#b_155069_1_167146976390925986 .c.e_caixa {
+  background: #fff !important; border: 1px solid var(--jz-line) !important;
+  border-radius: var(--jz-radius) !important; box-shadow: var(--jz-shadow);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+#b_155069_1_167146976390925986 .c.e_caixa:hover { transform: translateY(-6px); box-shadow: var(--jz-shadow-hover); }
+
+/* ---------- Chamada final ---------- */
+#b_155069_1_167147098511770356 .c.e_caixa {
+  border-radius: 32px !important;
+  background: radial-gradient(520px 300px at 100% 0%, rgba(141, 167, 80, .45), transparent 70%),
+              linear-gradient(135deg, #142c14, #2d5128) !important;
+  box-shadow: 0 30px 60px -28px rgba(20, 44, 20, .6);
+}
+
+/* ---------- Botões ---------- */
+.gpc-e .c.e_botao {
+  border-radius: 999px !important;
+  box-shadow: 0 14px 26px -14px rgba(20, 44, 20, .7);
+  font-weight: 700;
+  transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+}
+.gpc-e .c.e_botao:hover { transform: translateY(-2px); filter: brightness(1.05); }
+
+/* ---------- Rodapé ---------- */
+#b_155069_1_167147249098072595 {
+  background: linear-gradient(160deg, #142c14 0%, #0f2210 100%) !important;
+  border-radius: 40px 40px 0 0;
+}
+#b_155069_1_167147276106620159 { background-color: var(--jz-asparagus) !important; }
+
+/* ---------- WhatsApp e cookies ---------- */
+#gpc-lgpd { border-radius: 18px; box-shadow: 0 18px 50px -12px rgba(20, 44, 20, .35) !important; border: 1px solid var(--jz-line); }
+#gpc-lgpd-botoes-confirmar, #gpc-lgpd_botoes-confirmar { border-radius: 999px !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}

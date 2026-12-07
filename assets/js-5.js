@@ -2772,8 +2772,10 @@ function toggleMenu(event){
  }
 }
 
+if (btnMobile) {
 btnMobile.addEventListener('click', toggleMenu);
 btnMobile.addEventListener('touchstart', toggleMenu);
+}
 
 }
 }var scripts_estatisticas ={}, scripts_marketing ={};

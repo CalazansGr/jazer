@@ -56,9 +56,10 @@ html { scroll-behavior: smooth; }
 
 /* ---------- Topo ---------- */
 .novo-cabecalho {
-  background: rgba(255, 255, 255, .9) !important;
-  backdrop-filter: blur(12px) !important;
-  -webkit-backdrop-filter: blur(12px) !important;
+  background: #fff !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: 0 6px 24px -18px rgba(20, 44, 20, .45);
   border-bottom: 1px solid var(--jz-line) !important;
 }
 .novo-wordmark { font-size: 26px !important; font-weight: 800 !important; letter-spacing: -.04em !important; }
@@ -170,4 +171,9 @@ html { scroll-behavior: smooth; }
 
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* ---------- Abertura sem os cartões de serviço: seção compacta ---------- */
+@media (min-width: 801px) {
+  #b_155069_1_167146745024704601 { height: 270px !important; }
 }

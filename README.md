@@ -3,9 +3,17 @@
 Site da Jazer (conserto, manutenção, higienização e venda de cadeiras de escritório).
 Site estático em HTML/CSS/JS: abra `index.html` ou rode `python -m http.server` na pasta.
 
-## Paleta
-- Azul-marinho `#0b2a4a` (predominante) e amarelo `#ffb200` (destaque).
+## Paleta (verde)
+| Cor | Hex | Uso |
+|---|---|---|
+| Dark green | `#142C14` | rodapé, títulos, textos escuros |
+| Cal Poly green | `#2D5128` | blocos de destaque |
+| Fern green | `#537B2F` | logo do topo, botão de cookies |
+| Asparagus | `#8DA750` | botões e acentos |
+| Mindaro | `#E4EB9C` | destaques claros sobre fundo escuro |
+
 - Tema da home em `assets/jazer-theme.css`; páginas internas em `higienizacao/style.css`, `loja/style.css` e `sobre/sobre.css`.
+- Os ícones dos cards de serviço da home são imagens com cor embutida; o tom verde vem de um filtro (`hue-rotate`) em `assets/jazer-theme.css`.
 
 ## Trocar antes de publicar (hoje são dados de exemplo)
 - **Telefones / WhatsApp**: `(00) 0 0000-0000` e `5500000000000` (busque no projeto). O formulário da home usa `JAZER_WHATSAPP` no final de `index.html`.

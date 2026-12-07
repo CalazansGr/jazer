@@ -1,23 +1,41 @@
 /* ===== Tema Jazer =====
-   Cores da marca: azul-marinho (predominante) + amarelo (destaque).
-   Para trocar a paleta, altere as variáveis abaixo e os valores #0b2a4a / #ffb200 neste arquivo. */
+   Paleta verde:
+     #142C14  Dark green   (rodapé, textos escuros)
+     #2D5128  Cal Poly     (blocos de destaque)
+     #537B2F  Fern         (logo no topo, detalhes sobre branco)
+     #8DA750  Asparagus    (botões e acentos)
+     #E4EB9C  Mindaro      (destaques claros sobre fundo escuro)
+   Para trocar a paleta, altere as variáveis abaixo. */
 :root {
-  --jz-navy: #0b2a4a;
-  --jz-navy-2: #153d6b;
-  --jz-yellow: #ffb200;
+  --jz-dark: #142c14;
+  --jz-green: #2d5128;
+  --jz-fern: #537b2f;
+  --jz-asparagus: #8da750;
+  --jz-mindaro: #e4eb9c;
 }
 
-/* ---------- Home: bloco "Principais Vantagens" em azul ---------- */
-#b_155069_1_167146837523388084 { background-color: var(--jz-navy) !important; }
+/* ---------- Logo do topo: "zer" com contraste sobre fundo branco ---------- */
+.novo-wordmark span { color: var(--jz-fern) !important; }
+
+/* ---------- Home: bloco "Principais Vantagens" ---------- */
+#b_155069_1_167146837523388084 { background-color: var(--jz-green) !important; }
 #b_155069_1_167146837523388084 .gpc-e.e_texto .c *,
 #b_155069_1_167146837523388084 .gpc-e.e_titulo .c * { color: #fff !important; }
-#b_155069_1_167146837523388084 .gpc-e.e_icone .c { color: var(--jz-yellow) !important; }
+#b_155069_1_167146837523388084 .gpc-e.e_icone .c { color: var(--jz-mindaro) !important; }
 
-/* ---------- Home: caixa "Sua cadeira está quebrada?" em azul ---------- */
-#b_155069_1_167147098511770356 .c.e_caixa { background-color: var(--jz-navy) !important; }
+/* ---------- Home: caixa "Sua cadeira está quebrada?" ---------- */
+#b_155069_1_167147098511770356 .c.e_caixa { background-color: var(--jz-green) !important; }
 #b_155069_1_167147098511770356 .gpc-e.e_texto .c *,
 #b_155069_1_167147098511770356 .gpc-e.e_titulo .c * { color: #fff !important; }
-#b_155069_1_167147098511770356 #e_155069_1_44362 .c * { color: var(--jz-yellow) !important; }
+#b_155069_1_167147098511770356 #e_155069_1_44362 .c * { color: var(--jz-mindaro) !important; }
 
 /* ---------- Foco acessível ---------- */
-a:focus-visible, button:focus-visible { outline-color: var(--jz-yellow); }
+a:focus-visible, button:focus-visible { outline-color: var(--jz-asparagus); }
+
+/* ---------- Ícones dos cards de serviço (imagens com amarelo embutido) ---------- */
+#e_155069_1_92032 .c,
+#e_155069_1_70473 .c,
+#e_155069_1_167146783359052946 .c { filter: hue-rotate(38deg) saturate(.6) !important; }
+
+/* ---------- Aviso de cookies ---------- */
+#gpc-lgpd_botoes-confirmar { background-color: var(--jz-fern) !important; color: #fff !important; }

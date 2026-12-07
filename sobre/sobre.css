@@ -1,5 +1,5 @@
 /* ===== Página Sobre (usa as bases de ../loja/style.css) ===== */
-:root { --sb-verde: #1f7a3d; --sb-verde-escuro: #0f3d20; --sb-verde-claro: #e8f5ec; }
+:root { --sb-verde: #537b2f; --sb-verde-escuro: #142c14; --sb-verde-claro: #f0f4d4; }
 
 .sb-eyebrow {
   font-family: var(--fonte-titulo);
@@ -73,16 +73,16 @@
 /* ----- ESG ----- */
 .sb-esg { background: var(--sb-verde-escuro); color: #fff; }
 .sb-esg h2, .sb-esg h3 { color: #fff; }
-.sb-esg .sb-lead { color: #d6e9dc; }
+.sb-esg .sb-lead { color: #dde6b0; }
 .sb-esg .sb-lead strong { color: #fff; }
 .sb-card--esg { background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.18); }
 .sb-card--esg ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
-.sb-card--esg li { position: relative; padding-left: 22px; color: #e6f1ea; }
+.sb-card--esg li { position: relative; padding-left: 22px; color: #eef2cc; }
 .sb-card--esg li::before { content: ""; position: absolute; left: 0; top: 9px; width: 8px; height: 8px; border-radius: 50%; background: var(--cor-acento); }
 .sb-letra { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 12px; background: var(--cor-acento); color: var(--cor-texto-principal); font-family: var(--fonte-titulo); font-weight: 700; font-size: 26px; }
 .sb-esg-cta { max-width: 760px; margin: var(--espaco-4) auto 0; text-align: center; }
-.sb-esg-cta p { font-size: 18px; color: #f0f7f2; margin: 0 0 var(--espaco-2); }
-.sb-esg .sb-nota { color: #b9d3c1; }
+.sb-esg-cta p { font-size: 18px; color: #f6f8e4; margin: 0 0 var(--espaco-2); }
+.sb-esg .sb-nota { color: #cdd9a0; }
 
 /* ----- capitais ----- */
 .sb-caps { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }

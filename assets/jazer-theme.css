@@ -1,0 +1,23 @@
+/* ===== Tema Jazer =====
+   Cores da marca: azul-marinho (predominante) + amarelo (destaque).
+   Para trocar a paleta, altere as variáveis abaixo e os valores #0b2a4a / #ffb200 neste arquivo. */
+:root {
+  --jz-navy: #0b2a4a;
+  --jz-navy-2: #153d6b;
+  --jz-yellow: #ffb200;
+}
+
+/* ---------- Home: bloco "Principais Vantagens" em azul ---------- */
+#b_155069_1_167146837523388084 { background-color: var(--jz-navy) !important; }
+#b_155069_1_167146837523388084 .gpc-e.e_texto .c *,
+#b_155069_1_167146837523388084 .gpc-e.e_titulo .c * { color: #fff !important; }
+#b_155069_1_167146837523388084 .gpc-e.e_icone .c { color: var(--jz-yellow) !important; }
+
+/* ---------- Home: caixa "Sua cadeira está quebrada?" em azul ---------- */
+#b_155069_1_167147098511770356 .c.e_caixa { background-color: var(--jz-navy) !important; }
+#b_155069_1_167147098511770356 .gpc-e.e_texto .c *,
+#b_155069_1_167147098511770356 .gpc-e.e_titulo .c * { color: #fff !important; }
+#b_155069_1_167147098511770356 #e_155069_1_44362 .c * { color: var(--jz-yellow) !important; }
+
+/* ---------- Foco acessível ---------- */
+a:focus-visible, button:focus-visible { outline-color: var(--jz-yellow); }

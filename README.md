@@ -16,7 +16,7 @@ Site estático em HTML/CSS/JS: abra `index.html` ou rode `python -m http.server`
 - Os ícones dos cards de serviço da home são imagens com cor embutida; o tom verde vem de um filtro (`hue-rotate`) em `assets/jazer-theme.css`.
 
 ## Trocar antes de publicar (hoje são dados de exemplo)
-- **Telefones / WhatsApp**: `(00) 0 0000-0000` e `5500000000000` (busque no projeto). O formulário da home usa `JAZER_WHATSAPP` no final de `index.html`.
+- **Telefones / WhatsApp**: `(21) 99186-4477` / `5521991864477`. O formulário da home usa `JAZER_WHATSAPP` no final de `index.html`.
 - **E-mail, CNPJ e endereço**: `atendimento@jazer.com.br`, `00.000.000/0001-00`, "Endereço da empresa…" (rodapé da home, `sobre/`).
 - **Domínio**: URLs `https://jazer.com.br/` (canonical, Open Graph, JSON-LD). Crie um `sitemap.xml` e `CNAME` quando tiver o domínio.
 - **Textos de empresa herdados**: números (clientes/consertos/"Desde 2015"), história em `sobre/`. Revise e atualize com os dados da Jazer.

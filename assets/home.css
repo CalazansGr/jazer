@@ -1,0 +1,76 @@
+/* ===== Home Jazer — Peças e Manutenção de Cadeiras ===== */
+.jz-home { font-family: Roboto, system-ui, sans-serif; color: var(--jz-dark); background: #fff; overflow: hidden; }
+.jz-wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+.jz-home h1, .jz-home h2, .jz-home h3 { margin: 0; letter-spacing: -.03em; line-height: 1.12; }
+.jz-home p { margin: 0; }
+.jz-section { padding: 76px 0; }
+.jz-section--paper { background: var(--jz-paper); }
+.jz-section h2 { font-size: clamp(26px, 4vw, 38px); text-align: center; font-weight: 800; }
+.jz-lead { text-align: center; color: #3c4b39; max-width: 640px; margin: 14px auto 0; font-size: 17px; line-height: 1.55; }
+
+/* Botões */
+.jz-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; background: #25a244; color: #fff !important;
+  font-weight: 700; font-size: 17px; text-decoration: none; padding: 16px 30px; border-radius: 999px;
+  box-shadow: 0 16px 30px -14px rgba(20,44,20,.75); transition: transform .2s, filter .2s; text-align: center; }
+.jz-btn:hover { transform: translateY(-2px); filter: brightness(1.07); }
+.jz-btn svg { width: 22px; height: 22px; fill: currentColor; flex: none; }
+.jz-btn--outline { background: transparent; color: var(--jz-green) !important; box-shadow: inset 0 0 0 2px var(--jz-green); }
+.jz-btn-row { text-align: center; margin-top: 38px; }
+
+/* Hero */
+.jz-hero { position: relative; color: #fff; padding: 96px 0 84px; background: #142c14 url(hero-d.webp) center/cover no-repeat; }
+.jz-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, rgba(20,44,20,.93) 0%, rgba(20,44,20,.8) 48%, rgba(20,44,20,.35) 100%); }
+.jz-hero .jz-wrap { position: relative; }
+.jz-hero h1 { font-size: clamp(30px, 5.2vw, 54px); font-weight: 800; max-width: 760px; }
+.jz-hero h1 em { font-style: normal; color: var(--jz-mindaro); }
+.jz-hero .jz-sub { font-size: clamp(16px, 2vw, 19px); line-height: 1.55; max-width: 640px; margin-top: 20px; color: #e9f0dc; }
+.jz-hero .jz-btn { margin-top: 32px; }
+.jz-trust { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 22px; font-size: 14.5px; font-weight: 500; color: var(--jz-mindaro); }
+.jz-trust span::before { content: "✓ "; font-weight: 800; }
+
+/* Passos */
+.jz-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 44px; counter-reset: p; }
+.jz-step { background: #fff; border-radius: var(--jz-radius); border: 1px solid var(--jz-line); box-shadow: var(--jz-shadow); padding: 30px 26px; }
+.jz-step::before { counter-increment: p; content: counter(p); display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%;
+  background: var(--jz-green); color: var(--jz-mindaro); font-weight: 800; font-size: 20px; margin-bottom: 16px; }
+.jz-step h3 { font-size: 20px; margin-bottom: 8px; }
+.jz-step p { color: #3c4b39; line-height: 1.55; }
+
+/* Serviços */
+.jz-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 44px; }
+.jz-card { background: #fff; border: 1px solid var(--jz-line); border-radius: var(--jz-radius); box-shadow: var(--jz-shadow); padding: 28px 26px; transition: transform .25s, box-shadow .25s; }
+.jz-card:hover { transform: translateY(-6px); box-shadow: var(--jz-shadow-hover); }
+.jz-card svg { width: 46px; height: 46px; padding: 10px; border-radius: 14px; background: var(--jz-paper); stroke: var(--jz-fern); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; margin-bottom: 14px; box-sizing: border-box; }
+.jz-card h3 { font-size: 19px; margin-bottom: 8px; }
+.jz-card p { color: #3c4b39; line-height: 1.55; font-size: 15.5px; }
+.jz-card:last-child:nth-child(3n + 2) { grid-column: auto; }
+
+/* Diferenciais */
+.jz-dark { background: radial-gradient(800px 420px at 100% 0%, rgba(141,167,80,.35), transparent 65%), linear-gradient(135deg, #142c14 0%, #2d5128 62%, #3b6a2c 100%); color: #fff; }
+.jz-dark h2 { color: #fff; }
+.jz-why { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 44px; }
+.jz-why div { background: rgba(255,255,255,.07); box-shadow: inset 0 0 0 1px rgba(228,235,156,.22); border-radius: 20px; padding: 26px; }
+.jz-why h3 { font-size: 19px; color: var(--jz-mindaro); margin-bottom: 8px; }
+.jz-why p { line-height: 1.55; color: #e9f0dc; }
+
+/* Chamada final */
+.jz-final { text-align: center; }
+.jz-final p { max-width: 560px; margin: 14px auto 0; font-size: 18px; color: #3c4b39; line-height: 1.5; }
+.jz-final .jz-btn { margin-top: 30px; }
+
+/* Rodapé */
+.jz-footer { background: linear-gradient(160deg, #142c14 0%, #0f2210 100%); color: #d8e3c4; padding: 52px 0 28px; border-radius: 40px 40px 0 0; text-align: center; font-size: 15px; line-height: 1.7; }
+.jz-footer strong { display: block; color: #fff; font-size: 20px; margin-bottom: 10px; }
+.jz-footer a { color: var(--jz-mindaro); }
+.jz-footer .jz-copy { margin-top: 26px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.12); font-size: 13.5px; color: #a9b99a; }
+
+/* Cabeçalho: tagline */
+.novo-tag { display: none; font-size: 12px; font-weight: 500; color: #5b6b57; letter-spacing: 0; margin-left: 10px; }
+@media (min-width: 1000px) { .novo-tag { display: inline; } }
+
+@media (max-width: 860px) {
+  .jz-section { padding: 56px 0; }
+  .jz-steps, .jz-grid, .jz-why { grid-template-columns: 1fr; }
+  .jz-hero { padding: 64px 0 56px; }
+  .jz-btn { width: 100%; box-sizing: border-box; }
+}

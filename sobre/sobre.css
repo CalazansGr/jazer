@@ -118,3 +118,7 @@
   .sb-caps { justify-content: flex-start; }
   .sb-esg-cta { text-align: left; }
 }
+
+/* Contadores: 3 itens */
+.numeros-grid { grid-template-columns: 1fr; }
+@media (min-width: 768px) { .numeros-grid { grid-template-columns: repeat(3, 1fr); } }

@@ -98,3 +98,8 @@
   .jz-faq-resp p { font-size: 15px; }
 }
 .jz-faq .jz-lead { margin: 14px auto 0; }
+
+/* Destaque da palavra-chave do título */
+.jz-hero h1 em { color: var(--jz-mindaro); text-shadow: 0 0 40px rgba(228,235,156,.35); }
+.jz-hero .jz-sub { font-size: clamp(15px, 1.8vw, 17px); opacity: .92; }
+.jz-hero .jz-sub { max-width: 720px; }

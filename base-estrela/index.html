@@ -52,7 +52,9 @@ ev.forEach(function(e){addEventListener(e,go,{capture:true,passive:true})});addE
 .pi-faq summary::after{content:"+";float:right;font-size:20px;line-height:1;color:#537b2f}
 .pi-faq details[open] summary::after{content:"–"}
 .pi-faq p{margin:10px 0 0;color:#4a5a44}
-.pi-hero{background:#142c14;}
+.pi-hero{background:linear-gradient(90deg,#142c14 0%,#142c14 40%,rgba(20,44,20,.7) 50%,rgba(20,44,20,.15) 66%,rgba(20,44,20,0) 100%),#142c14 url('../assets/base-hero-mulher.jpg') right center/contain no-repeat;}
+.pi-hero-mob{display:none}
+@media(max-width:800px){.pi-hero{background:#142c14;padding-top:20px}.pi-hero-mob{display:block;width:100%;max-width:420px;height:auto;border-radius:18px;margin:0 auto 4px;box-shadow:0 18px 40px -20px rgba(0,0,0,.7)}}
 .pi-hero .hero-inner{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);align-items:center;gap:40px}
 .pi-hero-foto{margin:0;background:#fff;border-radius:24px;padding:20px;box-shadow:0 24px 48px -24px rgba(0,0,0,.6)}
 .pi-hero-foto img{display:block;width:100%;height:auto}
@@ -91,6 +93,7 @@ ev.forEach(function(e){addEventListener(e,go,{capture:true,passive:true})});addE
   <!-- HERO -->
   <section class="hero sb-hero pi-hero">
     <div class="container hero-inner">
+      <img class="pi-hero-mob" src="../assets/base-hero-mulher-m.jpg" alt="Mulher com as mãos na cabeça ao lado de uma cadeira de escritório caída com a base estrela quebrada" width="517" height="693">
       <div class="hero-texto">
         <p class="sb-eyebrow">Troca de base estrela</p>
         <h1>Base da cadeira rachada ou quebrada? Trocamos a estrela no seu endereço.</h1>
@@ -103,7 +106,6 @@ ev.forEach(function(e){addEventListener(e,go,{capture:true,passive:true})});addE
           <a class="botao botao-secundario" href="#sinais">Como saber se é isso?</a>
         </div>
       </div>
-      <figure class="pi-hero-foto"><img src="../assets/pecas/base.jpg" alt="Base estrela para cadeira de escritório" width="600" height="450"></figure>
     </div>
   </section>
 

@@ -52,10 +52,12 @@ ev.forEach(function(e){addEventListener(e,go,{capture:true,passive:true})});addE
 .pi-faq summary::after{content:"+";float:right;font-size:20px;line-height:1;color:#537b2f}
 .pi-faq details[open] summary::after{content:"–"}
 .pi-faq p{margin:10px 0 0;color:#4a5a44}
-.pi-hero{background:linear-gradient(90deg,#142c14 0%,#142c14 40%,rgba(20,44,20,.7) 50%,rgba(20,44,20,.15) 66%,rgba(20,44,20,0) 100%),#142c14 url('../assets/base-hero-mulher.jpg') right center/contain no-repeat;}
+.pi-hero{background:#142c14;}
+.pi-hero .hero-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:40px}
+.pi-hero-desk{display:block;width:100%;height:auto;border-radius:20px;box-shadow:0 24px 48px -24px rgba(0,0,0,.7)}
 .pi-hero-mob{display:none}
+@media(max-width:800px){.pi-hero .hero-inner{grid-template-columns:1fr;gap:20px}.pi-hero-desk{display:none}}
 @media(max-width:800px){.pi-hero{background:#142c14;padding-top:20px}.pi-hero-mob{display:block;width:100%;max-width:420px;height:auto;border-radius:18px;margin:0 auto 4px;box-shadow:0 18px 40px -20px rgba(0,0,0,.7)}}
-.pi-hero .hero-inner{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);align-items:center;gap:40px}
 .pi-hero-foto{margin:0;background:#fff;border-radius:24px;padding:20px;box-shadow:0 24px 48px -24px rgba(0,0,0,.6)}
 .pi-hero-foto img{display:block;width:100%;height:auto}
 .pi-outras{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;list-style:none;margin:0;padding:0}
@@ -106,6 +108,7 @@ ev.forEach(function(e){addEventListener(e,go,{capture:true,passive:true})});addE
           <a class="botao botao-secundario" href="#sinais">Como saber se é isso?</a>
         </div>
       </div>
+      <img class="pi-hero-desk" src="../assets/base-hero-mulher.jpg" alt="Mulher com as mãos na cabeça ao lado de uma cadeira de escritório caída com a base estrela quebrada" width="792" height="675">
     </div>
   </section>
 
@@ -129,7 +132,7 @@ ev.forEach(function(e){addEventListener(e,go,{capture:true,passive:true})});addE
         <li><span>/</span><div>Cadeira inclinada<small>Ela pende para um lado quando você senta.</small></div></li>
         <li><span>✕</span><div>Perna quebrada<small>Uma das pontas partiu ou soltou.</small></div></li>
         <li><span>○</span><div>Rodinha não encaixa<small>O furo da rodinha alargou ou quebrou.</small></div></li>
-        <li><span>!</span><div>Estalo ao sentar<small>Barulho de plástico forçando embaixo da cadeira.</small></div></li>
+        <li><span>!</span><div>Pistão arrastando no chão<small>A base cedeu e o pistão encosta ou arrasta no piso.</small></div></li>
       </ul>
       <div class="sb-destaque-70">
         <p><strong>Não tem certeza?</strong> Mande uma foto da cadeira pelo WhatsApp que a gente confirma qual peça precisa trocar.</p>

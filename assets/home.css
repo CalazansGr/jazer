@@ -18,7 +18,7 @@
 .jz-btn-row { text-align: center; margin-top: 38px; }
 
 /* Hero */
-.jz-hero { position: relative; color: #fff; padding: 96px 0 84px; min-height: 360px; display: flex; align-items: center; background: #142c14 url(hero-tecnico-inv.jpg) right center/contain no-repeat; }
+.jz-hero { position: relative; color: #fff; padding: 96px 0 84px; min-height: 360px; display: flex; align-items: center; background: #142c14 url(hero-aperto-mao-m.jpg?v=2) right center/contain no-repeat; }
 .jz-hero > .jz-wrap { width: 100%; }
 /* Foto inteira a direita; o verde cobre a esquerda (texto) e se funde na borda da foto */
 .jz-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #142c14 0%, #142c14 38%, rgba(20,44,20,.75) 50%, rgba(20,44,20,.2) 68%, rgba(20,44,20,.1) 100%); }
